@@ -1,0 +1,13 @@
+name: my first GitHubActionFile
+
+on: push
+
+jobs: 
+  demoGitHubAction:
+     runs-on: ubuntu-latest
+     steps: 
+      - name: Print Hello World
+        run: echo "hello World"
+    
+      - name: List the GitHubActionFile
+        run: ls
