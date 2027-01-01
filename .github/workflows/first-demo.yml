@@ -7,11 +7,12 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
 
       - name: Print Hello World
         run: echo "Hello World"
 
       - name: List repository files
         run: ls -la
+
+      - name: "Read Readme file"
+        run: cat README.md
