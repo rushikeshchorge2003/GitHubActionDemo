@@ -1,13 +1,17 @@
-name: my first GitHubActionFile
+name: My First GitHub Action
 
 on: push
 
-jobs: 
+jobs:
   demoGitHubAction:
-     runs-on: ubuntu-latest
-     steps: 
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Print Hello World
-        run: echo "hello World"
-    
-      - name: List the GitHubActionFile
-        run: ls
+        run: echo "Hello World"
+
+      - name: List repository files
+        run: ls -la
